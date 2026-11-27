@@ -1,0 +1,93 @@
+/* Style général de la page */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+
+    background-image: url("love.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    text-align: center;
+    color: #fff;
+}
+
+/* Conteneur principal */
+.container {
+    width: 80%;
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Titres */
+h1, h2 {
+    color: #fff;
+}
+
+/* Paragraphes */
+p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* Boutons */
+button {
+    padding: 12px 25px;
+    margin: 10px;
+    border: none;
+    border-radius: 25px;
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#oui {
+    background-color: #ff1493;
+    color: white;
+}
+
+#non {
+    background-color: white;
+    color: #ff1493;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+/* Message */
+#message {
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+/* Lettre d'amour */
+#lettre {
+    display: none;
+    margin-top: 25px;
+    padding: 20px;
+    background: url("image/love.jpg");
+    border-radius: 15px;
+}
+
+/* Bloc musique */
+#musique {
+    margin: 30px auto;
+    padding: 20px;
+    width: 80%;
+    max-width: 500px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+}
+
+audio {
+    width: 100%;
+    margin-top: 15px;
+}
